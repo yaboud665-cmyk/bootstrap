@@ -1,0 +1,311 @@
+/* Small */
+@media (min-width: 640px) {
+
+ }
+
+/* Medium */
+@media (min-width: 768px) {
+    /* start navbar */
+    #navbar .container{
+        padding-left: 0px ;
+        padding-right: 0px ;
+    }
+    /* end navbar */
+    /* start feature */
+    .featured-title {
+    font-size: 36px;
+}
+    /* end feature */
+    /* start testmonial */
+    .test .featured-title {
+    font-size: 36px;
+}
+.test .container, .container-md, .container-sm {
+        max-width: 85%;
+    }
+    /* end testmonial */
+    /* start fqa */
+    .fqa .featured-title{
+    font-size:36px;
+}
+    /* end fqa */
+    /* start contact */
+    .contact .featured-title{
+
+    font-size:36px;
+
+    background:linear-gradient(90deg,#9333EA 10%,#F59E0B 100%);
+    background-clip:text;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    
+}
+
+    /* end contact */
+
+
+ }
+
+/* Large */
+@media (min-width: 991.98px) {
+    /* start navbar */
+
+    .navbar .nav-link:hover{
+    background-color: transparent;
+}
+.navbar .nav-link::before{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:15px;
+    width:0;
+    height:2px;
+    background:#7C3AED;
+    transition:.35s;
+}
+
+.navbar .nav-link:hover::before,
+.navbar .nav-link.current::before{
+
+    width:100%;
+}
+.navbar-collapse{
+        width: 100vw;
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 0;
+    }
+    .navbar-nav .nav-link {
+        width: 100%;
+        padding: 18px 24px;
+        border-radius: 0;
+        margin: 0;
+        
+    }
+    .navbar-nav .nav-link {
+        font-weight: 600;
+        font-family:"EXO", sans-serif;
+    }
+    /* end navbar */
+        /* start mega-menue */
+    .mega-menu .property-item{
+    background-color: transparent;
+    width: 100%;
+    padding-right: 0;
+
+}
+.property-img {
+    width: 70px;
+    height: 70px;
+}
+.property-item h6 {
+    font-size: 14px;
+}
+.property-info {
+    font-size: 13px;
+    line-height: -1px;
+}
+.mega-links li {
+    margin-top: 20px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 400;
+}
+.location-card {
+    width: 100%;
+    height: 90px;
+    margin-bottom: 25px;
+}
+.location-card span {
+    font-size: 14px;
+}
+.location-card .overlay:hover {
+    background: rgba(77, 27, 143, 0.55);
+}
+.location-card h5 {
+    font-size: 18px;
+}
+.resource-card {
+    width: 100%;
+}
+.resource-icon {
+    width: 50px;
+    height: 50px;
+}
+.frist-line h5 {
+    font-size: 16px;
+}
+.resource-content p {
+    color: oklch(0.446 0.03 256.802);
+    font-size: 15px;
+    margin-top: 13px;
+}
+    .resource-green {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .resource-purple a  , .resource-green a {
+    margin-top: 15px;
+}
+.mega-menu .resource-card:hover .fa-arrow-right{
+    transform: translatex(3px);
+}
+.mega-menu .resource-card:hover{
+    border:  1px solid white;
+}
+.mega-menu .resource-purple:hover h5{
+    color: #7C3AED;
+}
+.mega-menu .resource-green:hover h5{
+    color: #16A34A;
+}
+.mega-menu .fa-arrow-right{
+    transform: translatex(0);
+    transition: all 0.3s;
+}
+    /* end mega-menue */
+    /* start hero section */
+    #hero {
+    padding: 78px 0 0;
+}
+.hero-title {
+    font-size: 60px;
+}
+#hero .container {
+        max-width: 850px;
+    }
+    /* end hero section */
+}
+
+    
+ 
+ @media (min-width: 1024px) { 
+/* start feature */
+.feature .container, .container-md, .container-sm {
+        max-width: 95%;
+    }
+        .feature .featured-title {
+        font-size: 48px;
+    }
+/* end feature */
+/* satrt services */
+.services .featured-title{
+    font-size:38px;
+}
+/* end services */
+/* start fqa */
+    .fqa .featured-title{
+    font-size:48px;
+}
+    /* end fqa */
+        /* start contact */
+    .contact .featured-title{
+
+    font-size:48px;
+
+    background:linear-gradient(90deg,#9333EA 15%,#F59E0B 100%);
+    background-clip:text;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    
+}
+
+    /* end contact */
+ }
+
+
+/* Extra Large */
+@media (min-width: 1280px) {
+    /* start navbar */
+    .navbar .nav-link::before{
+
+    content:"";
+    position:absolute;
+    bottom:15px;
+    left:0;
+    width:0;
+    height:3px;
+    background:oklch(0.541 0.281 293.009);
+    transition:.35s;
+
+}
+.navbar .nav-link:hover{
+    background-color: transparent;
+}
+    /* end navbar */
+    /* strat services */
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 80%;
+    }
+    /* end services */
+        /* start testmonial */
+    .test .featured-title {
+    font-size: 48px;
+}
+    /* end testmonial */
+ }
+
+/* 2X Large */
+@media (min-width: 1536px) { 
+    
+}
+@media(max-width:991.98px){
+    .custom-navbar{
+        min-height:auto;
+        padding:14px 0;
+    }
+
+    .navbar-nav{
+        width:100%;
+        gap:0;
+    }
+    .navbar-nav .nav-item{
+        width:100%;
+    }
+    .navbar .nav-link{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:16px 18px;
+        margin-bottom:8px;
+        
+    }
+
+    /* hide underline */
+
+    .navbar .nav-link::before{
+
+        display:none;
+    }
+
+
+    .dropdown-toggle::after{
+
+        margin-left:auto;
+    }
+
+    /* mega menu */
+
+    .mega-menu{
+
+        /* position:static!important; */
+
+        /* width:100%; */
+
+        transform:none!important;
+
+        left:0!important;
+
+        margin-top:8px;
+
+        border-radius:12px;
+
+        box-shadow:none;
+
+        border:1px solid #eee;
+    }
+    
+
+}
